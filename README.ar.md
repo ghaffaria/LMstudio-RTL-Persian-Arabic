@@ -8,6 +8,12 @@
 
 [تنزيل ملف ZIP لنظام Mac](https://github.com/ghaffaria/LMstudio-RTL-Persian-Arabic/releases/latest) · [راهنمای فارسی](README.fa.md)
 
+## مثال على MacBook
+
+![عرض النص الفارسي باتجاه RTL مع خط Vazirmatn في LM Studio على Mac](docs/images/lmstudio-macos-rtl-vazirmatn.png)
+
+قدّم صاحب المستودع هذه اللقطة أثناء استخدام التصحيح في LM Studio على Mac. تظهر فيها رسالة فارسية وعناوين وقائمة ونص مختلط؛ حقل الإدخال فارغ في هذه اللقطة.
+
 ## التثبيت والاستخدام
 
 تحتاج إلى Python 3.9 أو أحدث وإذن الكتابة داخل حزمة LM Studio. لا تثبّت الأداة مكتبات إضافية ولا ترسل بيانات عبر الشبكة.
