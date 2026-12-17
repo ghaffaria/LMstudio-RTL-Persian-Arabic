@@ -1,0 +1,32 @@
+@font-face {
+  font-family: "LM Local Vazirmatn";
+  src: url("./lmstudio-local-vazirmatn.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+[data-message-index] .markdown-body,
+[aria-label="Chat input"] {
+  font-family: "LM Local Vazirmatn", Tahoma, sans-serif !important;
+}
+[data-lm-local-dir="rtl"] { direction: rtl !important; text-align: right !important; }
+[data-lm-local-dir="ltr"] { direction: ltr !important; text-align: left !important; }
+[data-lm-local-dir="auto"] { unicode-bidi: plaintext; text-align: start !important; }
+[data-message-index] .markdown-body :is(p,li,blockquote,h1,h2,h3,h4,h5,h6),
+[aria-label="Chat input"] { unicode-bidi: plaintext; }
+[data-message-index] .markdown-body :is(ul,ol)[data-lm-local-dir] {
+  padding-inline-start: 2em !important;
+  padding-inline-end: 0 !important;
+}
+[data-message-index] .markdown-body table[data-lm-local-dir] :is(th,td) { text-align: start; }
+[data-message-index] .markdown-body :is(pre,code,pre *),
+[aria-label="Chat input"] :is(pre,code,pre *) {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+  direction: ltr !important;
+  text-align: left !important;
+  unicode-bidi: isolate !important;
+}
+[data-message-index] .markdown-body :is(.katex,.katex-display,math,mjx-container,.MathJax) {
+  direction: ltr !important;
+  unicode-bidi: isolate !important;
+}
