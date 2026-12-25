@@ -11,7 +11,7 @@ output.mkdir(exist_ok=True)
 archive = output / f'LM-Studio-RTL-Manager-mac-v{version}.zip'
 files = ['manager.py', 'LM Studio RTL Manager.command', 'payload-hashes.json',
          'README.md', 'README.fa.md', 'README.ar.md', 'VERIFICATION.md', 'LICENSE',
-         'VERSION', 'test_manager.py', 'build_release.py',
+         'VERSION', 'CHANGELOG.md', 'test_manager.py', 'build_release.py',
          'payload/lmstudio-local-rtl.css', 'payload/lmstudio-local-rtl.js',
          'payload/lmstudio-local-vazirmatn.ttf', 'payload/OFL.txt',
          'docs/images/lmstudio-macos-rtl-vazirmatn.png']
